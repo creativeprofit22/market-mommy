@@ -31,7 +31,7 @@ jobs:
       # Verified 2026-09-19: GitHub API /repos/actions/setup-node/git/ref/tags/v6
       # returned this immutable commit (setup-node 6.5.0).
       - name: Set up pinned Node
-        uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
         with:
           node-version: '24.21.0'
           package-manager-cache: false
